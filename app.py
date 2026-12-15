@@ -860,6 +860,76 @@ elif page == "06 · Ramanujan's Legacy":
 
     st.title("📜 Ramanujan's Legacy")
 
-    st.write(
-        "Explore the mathematical foundation and historical "
-        "contributions 
+    st.markdown("""
+    Explore the authentic mathematical contributions
+    of Srinivasa Ramanujan.
+    """)
+
+    st.subheader("The Integer Partition Function")
+
+    st.latex(
+        r"p(n)=\text{Number of unordered partitions of }n"
+    )
+
+    st.latex(
+        r"\sum_{n=0}^{\infty}p(n)x^n"
+        r"=\prod_{k=1}^{\infty}\frac{1}{1-x^k}"
+    )
+
+    st.subheader("Ramanujan's Famous Congruences")
+
+    st.latex(r"p(5n+4)\equiv0\pmod5")
+    st.latex(r"p(7n+5)\equiv0\pmod7")
+    st.latex(r"p(11n+6)\equiv0\pmod{11}")
+
+    st.subheader("Original Mathematical Research")
+
+    st.markdown("""
+    **1. S. Ramanujan (1919)**
+
+    *Some properties of p(n), the number of partitions of n.*
+
+    Proceedings of the Cambridge Philosophical Society,
+    Volume XIX, pages 207–210.
+
+    [Read original paper](https://ramanujan.sirinudi.org/Volumes/published/ram25.html)
+
+    **2. S. Ramanujan (1920)**
+
+    *Congruence properties of partitions.*
+
+    Proceedings of the London Mathematical Society,
+    Series 2, Volume XVIII.
+
+    [Read original paper](https://ramanujan.sirinudi.org/Volumes/published/ram28.html)
+    """)
+
+    st.info("""
+    The modulo 5 and modulo 7 congruences are
+    associated with Ramanujan's 1919 work.
+    The modulo 11 congruence appears in his 1920 work.
+    """)
+
+    st.subheader("How Our Mathematical Engine Works")
+
+    st.markdown("""
+    1. Euler's generalized pentagonal-number recurrence
+       calculates partition numbers.
+    2. Recursive generation enumerates unordered partitions.
+    3. Modular arithmetic checks divisibility.
+    4. Plotly visualizes mathematical data.
+    5. Streamlit creates the interactive interface.
+    """)
+
+    st.subheader("Our Innovation")
+
+    st.markdown("""
+    RAMANUJAN AI combines authentic Ramanujan mathematics,
+    interactive visualization, mathematical experimentation
+    and practical modelling.
+
+    Instead of simply providing answers, the platform
+    encourages users to discover patterns, test conjectures
+    and connect mathematics to real-world applications.
+    """)
+
